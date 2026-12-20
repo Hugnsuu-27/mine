@@ -1,0 +1,15 @@
+name: build-windows
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo build --release
+        working-directory: lite-launcher
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LiteLauncher
+          path: lite-launcher/target/release/lite-launcher.exe
