@@ -1,0 +1,3 @@
+CACH 1 (khong can cai gi): day thu muc nay len 1 repo GitHub moi -> tab Actions -> build-windows -> tai file LiteLauncher (lite-launcher.exe).
+CACH 2 (tren may Windows): cai Rust tu https://rustup.rs (chon GNU hoac MSVC), mo cmd trong thu muc nay, chay:  cargo build --release
+File ra: target\release\lite-launcher.exe  -> chep ra thu muc rieng roi chay (no tao thu muc data/ ngay canh).
